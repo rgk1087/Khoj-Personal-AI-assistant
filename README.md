@@ -1,2 +1,3 @@
 # Khoj-Personal-AI-assistant
-AI ASSIstant
+AI ASSISTANT
+
